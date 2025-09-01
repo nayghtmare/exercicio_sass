@@ -1,0 +1,45 @@
+@use 'variables' as v;
+@use 'mixins' as m;
+
+
+.products {
+margin-top: v.$space-5;
+display: grid;
+grid-template-columns: repeat(3, 32.66%);
+column-gap: 1%;
+row-gap: 4%;
+width: 100%;
+}
+
+
+.product-item {
+img {
+width: 100%;
+border-radius: v.$radius-lg;
+}
+}
+
+
+.product-button {
+@include m.button(v.$color-success, v.$color-white);
+
+
+&:hover {
+background-color: v.$color-success-hover;
+}
+}
+
+
+// Breakpoints
+@include m.respond-max(v.$break-md) {
+.products {
+grid-template-columns: repeat(2, 48.5%);
+column-gap: 3%;
+}
+}
+
+
+@include m.respond-max(v.$break-sm) {
+.products { display: block; }
+.product-item { margin-bottom: v.$space-4; }
+}

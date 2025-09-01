@@ -1,0 +1,9 @@
+// Carrega variáveis e mixins (namespaces v e m)
+@use 'variables' as v;
+@use 'mixins' as m;
+
+
+// Partes que emitem CSS
+@use 'base';
+@use 'header';
+@use 'products';

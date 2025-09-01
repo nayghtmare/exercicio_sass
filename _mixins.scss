@@ -1,0 +1,38 @@
+@use 'variables' as v;
+
+
+// Container centralizado
+@mixin container {
+max-width: v.$container-max;
+width: 100%;
+margin: 0 auto;
+}
+
+
+// Flex utilitário
+@mixin flex-between-center {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+
+// Botão básico
+@mixin button($bg, $color) {
+display: block;
+background-color: $bg;
+color: $color;
+text-align: center;
+padding: v.$space-1 0;
+border-radius: v.$radius-md;
+margin-top: v.$space-1;
+text-decoration: none;
+}
+
+
+// Media query por largura máxima
+@mixin respond-max($bp) {
+@media screen and (max-width: $bp) {
+@content;
+}
+}

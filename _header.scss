@@ -1,0 +1,39 @@
+@use 'variables' as v;
+@use 'mixins' as m;
+
+
+header {
+background-color: v.$color-primary;
+position: sticky;
+top: 0;
+left: 0;
+
+
+.container {
+@include m.flex-between-center;
+padding: v.$space-2 0;
+}
+
+
+.menu {
+display: flex;
+
+
+li {
+font-weight: bold;
+margin-left: v.$space-3;
+
+
+a {
+color: v.$color-white;
+text-decoration: none;
+}
+}
+}
+}
+
+
+// Responsivo
+@include m.respond-max(v.$break-md) {
+.container { max-width: 80%; }
+}
