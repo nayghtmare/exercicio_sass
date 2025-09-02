@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "sass": "^1.91.0"
+  },
+  "scripts": {
+    "sass": "node-sass input.scss output.css"
+  }
+}
